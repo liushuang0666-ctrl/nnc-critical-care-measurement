@@ -1,0 +1,83 @@
+[
+  {
+    "label": "MIMIC propofol-only",
+    "n": 3710,
+    "shift_points": 10.351002407671656,
+    "ci_low": -22.481444097252318,
+    "ci_high": 56.22432594185081,
+    "bootstrap_n": 400,
+    "delta_aic": -0.6632728087179203
+  },
+  {
+    "label": "eICU propofol-only",
+    "n": 415,
+    "shift_points": -70.64405914751137,
+    "ci_low": -79.46663852192161,
+    "ci_high": 24.20309852945015,
+    "bootstrap_n": 395,
+    "delta_aic": -2.1539345720769347
+  },
+  {
+    "label": "MIMIC exclude CRRT",
+    "n": 3178,
+    "shift_points": 16.68372600111743,
+    "ci_low": -40.60296362341694,
+    "ci_high": 101.64678464021439,
+    "bootstrap_n": 400,
+    "delta_aic": 0.10473332974333971
+  },
+  {
+    "label": "MIMIC exclude ARDS/neurocritical",
+    "n": 1783,
+    "shift_points": 26.81523746209634,
+    "ci_low": 1.2256986379576813,
+    "ci_high": 85.12404401945068,
+    "bootstrap_n": 400,
+    "delta_aic": 7.192714268370537
+  },
+  {
+    "label": "eICU exclude ARDS/neurocritical",
+    "n": 228,
+    "shift_points": -66.36234309703087,
+    "ci_low": -71.4191266471844,
+    "ci_high": 23.986270983268895,
+    "bootstrap_n": 395,
+    "delta_aic": -2.9198281730302824
+  },
+  {
+    "label": "MIMIC propofol >=10 mL/h for >=24 h",
+    "n": 1581,
+    "shift_points": 22.624237263773995,
+    "ci_low": -28.677660622150768,
+    "ci_high": 63.80947696137439,
+    "bootstrap_n": 400,
+    "delta_aic": 1.1548308381627521
+  },
+  {
+    "label": "eICU propofol >=10 mL/h for >=24 h",
+    "n": 117,
+    "shift_points": 10.893581761621313,
+    "ci_low": -69.81020490440176,
+    "ci_high": 44.123973952103135,
+    "bootstrap_n": 400,
+    "delta_aic": -4.5435967120406815
+  },
+  {
+    "label": "MIMIC day-4 landmark",
+    "n": 3598,
+    "shift_points": 32.57509774202038,
+    "ci_low": -47.37214639252027,
+    "ci_high": 100.87760184279662,
+    "bootstrap_n": 400,
+    "delta_aic": 1.0483357206048822
+  },
+  {
+    "label": "eICU day-4 landmark",
+    "n": 412,
+    "shift_points": 15.885301232061385,
+    "ci_low": -62.08625150937432,
+    "ci_high": 44.5832248583839,
+    "bootstrap_n": 395,
+    "delta_aic": -6.947416643553481
+  }
+]

@@ -1,0 +1,308 @@
+{
+  "mice50": {
+    "imputations": 50,
+    "mean_shift_points": 15.663111054946434,
+    "sd_shift_points": 0.16650432403550394,
+    "median_shift_points": 15.557967881547208,
+    "q1_shift_points": 15.526179819072599,
+    "q3_shift_points": 15.777282940955123,
+    "mean_delta_aic": 0.9914342817793659
+  },
+  "evalues_negative_controls": {
+    "MIMIC-IV": {
+      "hospital_mortality": {
+        "n": 2528,
+        "events": 753,
+        "odds_ratio": 0.8027519522509863,
+        "ci_low": 0.6524701533412217,
+        "ci_high": 0.9876477775156757,
+        "p_value": 0.03775642784581386,
+        "approximate_rr": 0.8534968693911954,
+        "e_value_point": 1.6201081964561683,
+        "e_value_ci_limit": 1.1026156300114316,
+        "role": "primary"
+      },
+      "dvt_flag": {
+        "n": 2528,
+        "events": 222,
+        "odds_ratio": 1.0459798283072912,
+        "ci_low": 0.7635978429572474,
+        "ci_high": 1.432787967274294,
+        "p_value": 0.7794743024959846,
+        "approximate_rr": 1.0419998817533198,
+        "e_value_point": 1.2511980457524636,
+        "e_value_ci_limit": 1.0,
+        "role": "negative_control"
+      },
+      "fracture_flag": {
+        "n": 2528,
+        "events": 246,
+        "odds_ratio": 0.8067812405696544,
+        "ci_low": 0.596008511345176,
+        "ci_high": 1.0920917365190892,
+        "p_value": 0.1646081822341342,
+        "approximate_rr": 0.8257144107543516,
+        "e_value_point": 1.7166652748053466,
+        "e_value_ci_limit": 1.0,
+        "role": "negative_control"
+      }
+    },
+    "eICU-CRD": {
+      "hospital_mortality": {
+        "n": 286,
+        "events": 79,
+        "odds_ratio": 1.0025238382852466,
+        "ci_low": 0.5838481278183358,
+        "ci_high": 1.7214306228672285,
+        "p_value": 0.9927089182105168,
+        "approximate_rr": 1.0017459168400127,
+        "e_value_point": 1.0435665465055848,
+        "e_value_ci_limit": 1.0,
+        "role": "primary"
+      },
+      "dvt_flag": {
+        "n": 286,
+        "events": 28,
+        "odds_ratio": 0.3283368209481351,
+        "ci_low": 0.17714806514580647,
+        "ci_high": 0.6085591050717707,
+        "p_value": 0.00040390164204813305,
+        "approximate_rr": 0.3623782360602212,
+        "e_value_point": 4.963080119223398,
+        "e_value_ci_limit": 2.480283698648286,
+        "role": "negative_control"
+      },
+      "fracture_flag": {
+        "n": 286,
+        "events": 89,
+        "odds_ratio": 0.4514100928562001,
+        "ci_low": 0.2777394191318961,
+        "ci_high": 0.7336771732631657,
+        "p_value": 0.0013288705489267999,
+        "approximate_rr": 0.5777447995611843,
+        "e_value_point": 2.8556062583579487,
+        "e_value_ci_limit": 1.7340226529911709,
+        "role": "negative_control"
+      }
+    }
+  },
+  "mechanistic": [
+    {
+      "cohort": "MIMIC-IV",
+      "outcome": "any_hyperglycemia",
+      "kind": "binary",
+      "n": 3791,
+      "events": 2183,
+      "odds_ratio": 0.9868919126005783,
+      "ci_low": 0.9619984643808737,
+      "ci_high": 1.0124295237656633,
+      "p_value": 0.31140692029574735,
+      "approximate_rr": 0.9917669756744537,
+      "e_value_point": 1.099790617396123,
+      "e_value_ci_limit": 1.0
+    },
+    {
+      "cohort": "MIMIC-IV",
+      "outcome": "hyperglycemia_day_fraction",
+      "kind": "continuous",
+      "n": 3782,
+      "beta": -0.00743201000098265,
+      "ci_low": -0.010717283963100817,
+      "ci_high": -0.004146736038864483,
+      "p_value": 9.255719804576919e-06
+    },
+    {
+      "cohort": "MIMIC-IV",
+      "outcome": "hypertriglyceridemia_400",
+      "kind": "binary",
+      "n": 3782,
+      "events": 165,
+      "odds_ratio": 1.0836663221675065,
+      "ci_low": 1.0218727804515106,
+      "ci_high": 1.149196573453278,
+      "p_value": 0.0073128247452333445,
+      "approximate_rr": 1.0836663221675065,
+      "e_value_point": 1.3847748999804665,
+      "e_value_ci_limit": 1.1713759542512352
+    },
+    {
+      "cohort": "MIMIC-IV",
+      "outcome": "liver_enzyme_3uln",
+      "kind": "binary",
+      "n": 3782,
+      "events": 995,
+      "odds_ratio": 1.073836787928362,
+      "ci_low": 1.0422459807522342,
+      "ci_high": 1.106385122517854,
+      "p_value": 2.926001123810686e-06,
+      "approximate_rr": 1.073836787928362,
+      "e_value_point": 1.3554192077985303,
+      "e_value_ci_limit": 1.2520809245579605
+    },
+    {
+      "cohort": "MIMIC-IV",
+      "outcome": "pco2_max",
+      "kind": "continuous",
+      "n": 3716,
+      "beta": 0.19633373668608559,
+      "ci_low": 0.011843994034330174,
+      "ci_high": 0.380823479337841,
+      "p_value": 0.036997555075272734
+    },
+    {
+      "cohort": "MIMIC-IV",
+      "outcome": "modified_sofa_lab",
+      "kind": "continuous",
+      "n": 3791,
+      "beta": 0.05505948422541939,
+      "ci_low": 0.0350585435980603,
+      "ci_high": 0.07506042485277847,
+      "p_value": 6.834191925805706e-08
+    },
+    {
+      "cohort": "eICU-CRD",
+      "outcome": "any_hyperglycemia",
+      "kind": "binary",
+      "n": 429,
+      "events": 233,
+      "odds_ratio": 1.0662236170095472,
+      "ci_low": 0.967938591573834,
+      "ci_high": 1.1744885588459404,
+      "p_value": 0.19375589088320533,
+      "approximate_rr": 1.0303784450833835,
+      "e_value_point": 1.2073001650870836,
+      "e_value_ci_limit": 1.0
+    },
+    {
+      "cohort": "eICU-CRD",
+      "outcome": "hyperglycemia_day_fraction",
+      "kind": "continuous",
+      "n": 429,
+      "beta": 0.00990145322092922,
+      "ci_low": -0.0033271963349709773,
+      "ci_high": 0.02313010277682942,
+      "p_value": 0.14237476375479532
+    },
+    {
+      "cohort": "eICU-CRD",
+      "outcome": "hypertriglyceridemia_400",
+      "kind": "binary",
+      "n": 429,
+      "events": 10,
+      "odds_ratio": 1.1890136839344048,
+      "ci_low": 0.976746576209338,
+      "ci_high": 1.4474107972509205,
+      "p_value": 0.08444315258085848,
+      "approximate_rr": 1.187592979351861,
+      "e_value_point": 1.6595930908496959,
+      "e_value_ci_limit": 1.0
+    },
+    {
+      "cohort": "eICU-CRD",
+      "outcome": "modified_sofa_lab",
+      "kind": "continuous",
+      "n": 429,
+      "beta": 0.006987813300799816,
+      "ci_low": -0.025537337598918984,
+      "ci_high": 0.03951296420051862,
+      "p_value": 0.6736928071272928
+    }
+  ],
+  "propofol_only": [
+    {
+      "cohort": "MIMIC-IV",
+      "n": 3796,
+      "reclassified_pct": 0.02608008429926234,
+      "upward_n": 99
+    },
+    {
+      "cohort": "eICU-CRD",
+      "n": 429,
+      "reclassified_pct": 0.02564102564102566,
+      "upward_n": 11
+    }
+  ],
+  "dose_response_sensitivity": [
+    {
+      "label": "MIMIC propofol-only",
+      "n": 3710,
+      "shift_points": 10.351002407671656,
+      "ci_low": -22.481444097252318,
+      "ci_high": 56.22432594185081,
+      "bootstrap_n": 400,
+      "delta_aic": -0.6632728087179203
+    },
+    {
+      "label": "eICU propofol-only",
+      "n": 415,
+      "shift_points": -70.64405914751137,
+      "ci_low": -79.46663852192161,
+      "ci_high": 24.20309852945015,
+      "bootstrap_n": 395,
+      "delta_aic": -2.1539345720769347
+    },
+    {
+      "label": "MIMIC exclude CRRT",
+      "n": 3178,
+      "shift_points": 16.68372600111743,
+      "ci_low": -40.60296362341694,
+      "ci_high": 101.64678464021439,
+      "bootstrap_n": 400,
+      "delta_aic": 0.10473332974333971
+    },
+    {
+      "label": "MIMIC exclude ARDS/neurocritical",
+      "n": 1783,
+      "shift_points": 26.81523746209634,
+      "ci_low": 1.2256986379576813,
+      "ci_high": 85.12404401945068,
+      "bootstrap_n": 400,
+      "delta_aic": 7.192714268370537
+    },
+    {
+      "label": "eICU exclude ARDS/neurocritical",
+      "n": 228,
+      "shift_points": -66.36234309703087,
+      "ci_low": -71.4191266471844,
+      "ci_high": 23.986270983268895,
+      "bootstrap_n": 395,
+      "delta_aic": -2.9198281730302824
+    },
+    {
+      "label": "MIMIC propofol >=10 mL/h for >=24 h",
+      "n": 1581,
+      "shift_points": 22.624237263773995,
+      "ci_low": -28.677660622150768,
+      "ci_high": 63.80947696137439,
+      "bootstrap_n": 400,
+      "delta_aic": 1.1548308381627521
+    },
+    {
+      "label": "eICU propofol >=10 mL/h for >=24 h",
+      "n": 117,
+      "shift_points": 10.893581761621313,
+      "ci_low": -69.81020490440176,
+      "ci_high": 44.123973952103135,
+      "bootstrap_n": 400,
+      "delta_aic": -4.5435967120406815
+    },
+    {
+      "label": "MIMIC day-4 landmark",
+      "n": 3598,
+      "shift_points": 32.57509774202038,
+      "ci_low": -47.37214639252027,
+      "ci_high": 100.87760184279662,
+      "bootstrap_n": 400,
+      "delta_aic": 1.0483357206048822
+    },
+    {
+      "label": "eICU day-4 landmark",
+      "n": 412,
+      "shift_points": 15.885301232061385,
+      "ci_low": -62.08625150937432,
+      "ci_high": 44.5832248583839,
+      "bootstrap_n": 395,
+      "delta_aic": -6.947416643553481
+    }
+  ]
+}

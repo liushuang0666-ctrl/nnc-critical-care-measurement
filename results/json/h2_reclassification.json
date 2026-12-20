@@ -1,0 +1,38 @@
+{
+  "MIMIC-IV": {
+    "n": 3796,
+    "off_diagonal_n": 251,
+    "reclassified_pct": 0.06612223393045313,
+    "overfed_sensitivity": 0.28169014084507044,
+    "overfed_specificity": 1.0,
+    "overfed_ppv": 1.0,
+    "overfed_npv": 0.9864936440677966,
+    "kappa_3cat": 0.4530739748107592,
+    "upward_n": 251,
+    "downward_n": 0,
+    "unchanged_n": 3545,
+    "net_upward_reclassification_index": 0.0661222339304531,
+    "idi_error_impact": 0.608439836991076,
+    "auc_nominal": 0.9461839493335854,
+    "auc_corrected": 1.0,
+    "delta_auc": 0.053816050666414594
+  },
+  "eICU-CRD": {
+    "n": 429,
+    "off_diagonal_n": 11,
+    "reclassified_pct": 0.02564102564102566,
+    "overfed_sensitivity": 0.5714285714285714,
+    "overfed_specificity": 1.0,
+    "overfed_ppv": 1.0,
+    "overfed_npv": 0.9857482185273159,
+    "kappa_3cat": 0.8343803741269785,
+    "upward_n": 11,
+    "downward_n": 0,
+    "unchanged_n": 418,
+    "net_upward_reclassification_index": 0.02564102564102564,
+    "idi_error_impact": 0.2143261599231998,
+    "auc_nominal": 0.9953528399311531,
+    "auc_corrected": 1.0,
+    "delta_auc": 0.004647160068846912
+  }
+}

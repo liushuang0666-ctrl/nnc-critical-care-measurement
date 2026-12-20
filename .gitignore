@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+
+# Controlled source data and patient-level derived tables are intentionally
+# excluded from the public repository.
+data/raw/
+data/private/
+work/
+*.zip
+*.token
+*.secret
+patients*.csv
+cohort*.csv
+*_cohort.csv
+*_mechanism*.csv
+*diagnosis_flags.csv
+
+# Local manuscript and review artifacts are not part of the code release.
+*.docx
+*.doc
+*.tmp
+~$*

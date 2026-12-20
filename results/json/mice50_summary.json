@@ -1,0 +1,9 @@
+{
+  "imputations": 50,
+  "mean_shift_points": 15.663111054946434,
+  "sd_shift_points": 0.16650432403550394,
+  "median_shift_points": 15.557967881547208,
+  "q1_shift_points": 15.526179819072599,
+  "q3_shift_points": 15.777282940955123,
+  "mean_delta_aic": 0.9914342817793659
+}

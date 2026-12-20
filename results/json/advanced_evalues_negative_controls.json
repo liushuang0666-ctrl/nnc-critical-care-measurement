@@ -1,0 +1,78 @@
+{
+  "MIMIC-IV": {
+    "hospital_mortality": {
+      "n": 2528,
+      "events": 753,
+      "odds_ratio": 0.8027519522509863,
+      "ci_low": 0.6524701533412217,
+      "ci_high": 0.9876477775156757,
+      "p_value": 0.03775642784581386,
+      "approximate_rr": 0.8534968693911954,
+      "e_value_point": 1.6201081964561683,
+      "e_value_ci_limit": 1.1026156300114316,
+      "role": "primary"
+    },
+    "dvt_flag": {
+      "n": 2528,
+      "events": 222,
+      "odds_ratio": 1.0459798283072912,
+      "ci_low": 0.7635978429572474,
+      "ci_high": 1.432787967274294,
+      "p_value": 0.7794743024959846,
+      "approximate_rr": 1.0419998817533198,
+      "e_value_point": 1.2511980457524636,
+      "e_value_ci_limit": 1.0,
+      "role": "negative_control"
+    },
+    "fracture_flag": {
+      "n": 2528,
+      "events": 246,
+      "odds_ratio": 0.8067812405696544,
+      "ci_low": 0.596008511345176,
+      "ci_high": 1.0920917365190892,
+      "p_value": 0.1646081822341342,
+      "approximate_rr": 0.8257144107543516,
+      "e_value_point": 1.7166652748053466,
+      "e_value_ci_limit": 1.0,
+      "role": "negative_control"
+    }
+  },
+  "eICU-CRD": {
+    "hospital_mortality": {
+      "n": 286,
+      "events": 79,
+      "odds_ratio": 1.0025238382852466,
+      "ci_low": 0.5838481278183358,
+      "ci_high": 1.7214306228672285,
+      "p_value": 0.9927089182105168,
+      "approximate_rr": 1.0017459168400127,
+      "e_value_point": 1.0435665465055848,
+      "e_value_ci_limit": 1.0,
+      "role": "primary"
+    },
+    "dvt_flag": {
+      "n": 286,
+      "events": 28,
+      "odds_ratio": 0.3283368209481351,
+      "ci_low": 0.17714806514580647,
+      "ci_high": 0.6085591050717707,
+      "p_value": 0.00040390164204813305,
+      "approximate_rr": 0.3623782360602212,
+      "e_value_point": 4.963080119223398,
+      "e_value_ci_limit": 2.480283698648286,
+      "role": "negative_control"
+    },
+    "fracture_flag": {
+      "n": 286,
+      "events": 89,
+      "odds_ratio": 0.4514100928562001,
+      "ci_low": 0.2777394191318961,
+      "ci_high": 0.7336771732631657,
+      "p_value": 0.0013288705489267999,
+      "approximate_rr": 0.5777447995611843,
+      "e_value_point": 2.8556062583579487,
+      "e_value_ci_limit": 1.7340226529911709,
+      "role": "negative_control"
+    }
+  }
+}

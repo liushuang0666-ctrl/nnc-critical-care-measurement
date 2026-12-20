@@ -1,0 +1,122 @@
+[
+  {
+    "cohort": "MIMIC-IV",
+    "outcome": "any_hyperglycemia",
+    "kind": "binary",
+    "n": 3791,
+    "events": 2183,
+    "odds_ratio": 0.9868919126005783,
+    "ci_low": 0.9619984643808737,
+    "ci_high": 1.0124295237656633,
+    "p_value": 0.31140692029574735,
+    "approximate_rr": 0.9917669756744537,
+    "e_value_point": 1.099790617396123,
+    "e_value_ci_limit": 1.0
+  },
+  {
+    "cohort": "MIMIC-IV",
+    "outcome": "hyperglycemia_day_fraction",
+    "kind": "continuous",
+    "n": 3782,
+    "beta": -0.00743201000098265,
+    "ci_low": -0.010717283963100817,
+    "ci_high": -0.004146736038864483,
+    "p_value": 9.255719804576919e-06
+  },
+  {
+    "cohort": "MIMIC-IV",
+    "outcome": "hypertriglyceridemia_400",
+    "kind": "binary",
+    "n": 3782,
+    "events": 165,
+    "odds_ratio": 1.0836663221675065,
+    "ci_low": 1.0218727804515106,
+    "ci_high": 1.149196573453278,
+    "p_value": 0.0073128247452333445,
+    "approximate_rr": 1.0836663221675065,
+    "e_value_point": 1.3847748999804665,
+    "e_value_ci_limit": 1.1713759542512352
+  },
+  {
+    "cohort": "MIMIC-IV",
+    "outcome": "liver_enzyme_3uln",
+    "kind": "binary",
+    "n": 3782,
+    "events": 995,
+    "odds_ratio": 1.073836787928362,
+    "ci_low": 1.0422459807522342,
+    "ci_high": 1.106385122517854,
+    "p_value": 2.926001123810686e-06,
+    "approximate_rr": 1.073836787928362,
+    "e_value_point": 1.3554192077985303,
+    "e_value_ci_limit": 1.2520809245579605
+  },
+  {
+    "cohort": "MIMIC-IV",
+    "outcome": "pco2_max",
+    "kind": "continuous",
+    "n": 3716,
+    "beta": 0.19633373668608559,
+    "ci_low": 0.011843994034330174,
+    "ci_high": 0.380823479337841,
+    "p_value": 0.036997555075272734
+  },
+  {
+    "cohort": "MIMIC-IV",
+    "outcome": "modified_sofa_lab",
+    "kind": "continuous",
+    "n": 3791,
+    "beta": 0.05505948422541939,
+    "ci_low": 0.0350585435980603,
+    "ci_high": 0.07506042485277847,
+    "p_value": 6.834191925805706e-08
+  },
+  {
+    "cohort": "eICU-CRD",
+    "outcome": "any_hyperglycemia",
+    "kind": "binary",
+    "n": 429,
+    "events": 233,
+    "odds_ratio": 1.0662236170095472,
+    "ci_low": 0.967938591573834,
+    "ci_high": 1.1744885588459404,
+    "p_value": 0.19375589088320533,
+    "approximate_rr": 1.0303784450833835,
+    "e_value_point": 1.2073001650870836,
+    "e_value_ci_limit": 1.0
+  },
+  {
+    "cohort": "eICU-CRD",
+    "outcome": "hyperglycemia_day_fraction",
+    "kind": "continuous",
+    "n": 429,
+    "beta": 0.00990145322092922,
+    "ci_low": -0.0033271963349709773,
+    "ci_high": 0.02313010277682942,
+    "p_value": 0.14237476375479532
+  },
+  {
+    "cohort": "eICU-CRD",
+    "outcome": "hypertriglyceridemia_400",
+    "kind": "binary",
+    "n": 429,
+    "events": 10,
+    "odds_ratio": 1.1890136839344048,
+    "ci_low": 0.976746576209338,
+    "ci_high": 1.4474107972509205,
+    "p_value": 0.08444315258085848,
+    "approximate_rr": 1.187592979351861,
+    "e_value_point": 1.6595930908496959,
+    "e_value_ci_limit": 1.0
+  },
+  {
+    "cohort": "eICU-CRD",
+    "outcome": "modified_sofa_lab",
+    "kind": "continuous",
+    "n": 429,
+    "beta": 0.006987813300799816,
+    "ci_low": -0.025537337598918984,
+    "ci_high": 0.03951296420051862,
+    "p_value": 0.6736928071272928
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "MIMIC care unit": {
+    "n": 3786,
+    "groups": 12,
+    "between_variance": 0.011880167461327284,
+    "within_variance": 0.07707418458071366,
+    "icc": 0.1335535270462379
+  },
+  "eICU hospital": {
+    "n": 410,
+    "groups": 15,
+    "between_variance": 0.007584814638769469,
+    "within_variance": 0.04405942678436448,
+    "icc": 0.14686660951460628
+  }
+}

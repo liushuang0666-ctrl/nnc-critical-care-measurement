@@ -1,0 +1,94 @@
+{
+  "MIMIC-IV": {
+    "n": 3796,
+    "events": 251,
+    "cv_auc": 0.9754730022083737,
+    "cv_brier": 0.059006200502088546,
+    "coefficients": [
+      {
+        "feature": "age",
+        "coefficient_per_original_unit": 0.0030287984735454763
+      },
+      {
+        "feature": "female",
+        "coefficient_per_original_unit": 1.1169028523263411
+      },
+      {
+        "feature": "bmi",
+        "coefficient_per_original_unit": 0.030052222228496968
+      },
+      {
+        "feature": "vent_hours",
+        "coefficient_per_original_unit": 0.00026631293371951777
+      },
+      {
+        "feature": "nominal_supply_ratio",
+        "coefficient_per_original_unit": 16.27919568304418
+      },
+      {
+        "feature": "prop_kcal",
+        "coefficient_per_original_unit": 0.0016568740553864671
+      },
+      {
+        "feature": "dex_kcal",
+        "coefficient_per_original_unit": 0.0018790994189374973
+      },
+      {
+        "feature": "cit_kcal",
+        "coefficient_per_original_unit": 0.0017148931986808447
+      },
+      {
+        "feature": "surgical",
+        "coefficient_per_original_unit": -0.34860328703395327
+      },
+      {
+        "feature": "crrt",
+        "coefficient_per_original_unit": -0.25035417911518376
+      }
+    ]
+  },
+  "eICU-CRD": {
+    "n": 429,
+    "events": 11,
+    "cv_auc": 0.9762940408873424,
+    "cv_brier": 0.04136298294243786,
+    "coefficients": [
+      {
+        "feature": "age",
+        "coefficient_per_original_unit": 0.0813912837021914
+      },
+      {
+        "feature": "female",
+        "coefficient_per_original_unit": 0.49219431753901965
+      },
+      {
+        "feature": "bmi",
+        "coefficient_per_original_unit": 0.028114534790400714
+      },
+      {
+        "feature": "vent_hours",
+        "coefficient_per_original_unit": 0.005590191148829734
+      },
+      {
+        "feature": "nominal_supply_ratio",
+        "coefficient_per_original_unit": 9.078039598257696
+      },
+      {
+        "feature": "prop_kcal",
+        "coefficient_per_original_unit": 0.002544886282420139
+      },
+      {
+        "feature": "dex_kcal",
+        "coefficient_per_original_unit": -0.0018108153213312601
+      },
+      {
+        "feature": "cit_kcal",
+        "coefficient_per_original_unit": 0.0
+      },
+      {
+        "feature": "apachescore",
+        "coefficient_per_original_unit": -0.005972023637742346
+      }
+    ]
+  }
+}

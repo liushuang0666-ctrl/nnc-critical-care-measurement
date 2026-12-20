@@ -1,0 +1,279 @@
+{
+  "measurement_error": {
+    "MIMIC-IV": {
+      "n": 3796,
+      "pearson_r": 0.8479924145794554,
+      "icc_absolute": 0.7109278860869701,
+      "mean_bias": 0.15316383697213246,
+      "bias_sd": 0.14265705945429571,
+      "loa_low": -0.12644399955828714,
+      "loa_high": 0.4327716735025521,
+      "median_bias": 0.11195697091463744,
+      "calibration_intercept": 0.1629202336814452,
+      "calibration_slope": 0.9636369068973952,
+      "r_squared": 0.7190911351842952,
+      "proportional_bias_slope": -0.03636309310260347
+    },
+    "eICU-CRD": {
+      "n": 429,
+      "pearson_r": 0.9657103409520849,
+      "icc_absolute": 0.9517291936652318,
+      "mean_bias": 0.04841315768464921,
+      "bias_sd": 0.07636696381446867,
+      "loa_low": -0.10126609139170939,
+      "loa_high": 0.1980924067610078,
+      "median_bias": 0.01240800000000003,
+      "calibration_intercept": 0.04749267124519493,
+      "calibration_slope": 1.0027085496946513,
+      "r_squared": 0.9325964626217921,
+      "proportional_bias_slope": 0.0027085496946516623
+    }
+  },
+  "threshold_proximity": {
+    "MIMIC-IV": {
+      "false_adequate_n": 26,
+      "false_adequate_nnc_median": 0.17065827077129844,
+      "true_overfed_n": 20
+    },
+    "eICU-CRD": {
+      "false_adequate_n": 6,
+      "false_adequate_nnc_median": 0.14484310432087316,
+      "true_overfed_n": 8
+    }
+  },
+  "vulnerable_patient_model": {
+    "MIMIC-IV": {
+      "n": 3796,
+      "events": 251,
+      "cv_auc": 0.9754730022083737,
+      "cv_brier": 0.059006200502088546,
+      "coefficients": [
+        {
+          "feature": "age",
+          "coefficient_per_original_unit": 0.0030287984735454763
+        },
+        {
+          "feature": "female",
+          "coefficient_per_original_unit": 1.1169028523263411
+        },
+        {
+          "feature": "bmi",
+          "coefficient_per_original_unit": 0.030052222228496968
+        },
+        {
+          "feature": "vent_hours",
+          "coefficient_per_original_unit": 0.00026631293371951777
+        },
+        {
+          "feature": "nominal_supply_ratio",
+          "coefficient_per_original_unit": 16.27919568304418
+        },
+        {
+          "feature": "prop_kcal",
+          "coefficient_per_original_unit": 0.0016568740553864671
+        },
+        {
+          "feature": "dex_kcal",
+          "coefficient_per_original_unit": 0.0018790994189374973
+        },
+        {
+          "feature": "cit_kcal",
+          "coefficient_per_original_unit": 0.0017148931986808447
+        },
+        {
+          "feature": "surgical",
+          "coefficient_per_original_unit": -0.34860328703395327
+        },
+        {
+          "feature": "crrt",
+          "coefficient_per_original_unit": -0.25035417911518376
+        }
+      ]
+    },
+    "eICU-CRD": {
+      "n": 429,
+      "events": 11,
+      "cv_auc": 0.9762940408873424,
+      "cv_brier": 0.04136298294243786,
+      "coefficients": [
+        {
+          "feature": "age",
+          "coefficient_per_original_unit": 0.0813912837021914
+        },
+        {
+          "feature": "female",
+          "coefficient_per_original_unit": 0.49219431753901965
+        },
+        {
+          "feature": "bmi",
+          "coefficient_per_original_unit": 0.028114534790400714
+        },
+        {
+          "feature": "vent_hours",
+          "coefficient_per_original_unit": 0.005590191148829734
+        },
+        {
+          "feature": "nominal_supply_ratio",
+          "coefficient_per_original_unit": 9.078039598257696
+        },
+        {
+          "feature": "prop_kcal",
+          "coefficient_per_original_unit": 0.002544886282420139
+        },
+        {
+          "feature": "dex_kcal",
+          "coefficient_per_original_unit": -0.0018108153213312601
+        },
+        {
+          "feature": "cit_kcal",
+          "coefficient_per_original_unit": 0.0
+        },
+        {
+          "feature": "apachescore",
+          "coefficient_per_original_unit": -0.005972023637742346
+        }
+      ]
+    }
+  },
+  "temporal_trends": {
+    "MIMIC-IV": {
+      "spearman_rho": 0.07546251217137294,
+      "p": 0.508626384090899,
+      "years": [
+        2110,
+        2111,
+        2112,
+        2113,
+        2114,
+        2115,
+        2117,
+        2118,
+        2119,
+        2120,
+        2121,
+        2122,
+        2123,
+        2124,
+        2125,
+        2126,
+        2127,
+        2128,
+        2129,
+        2130,
+        2131,
+        2132,
+        2133,
+        2134,
+        2135,
+        2136,
+        2137,
+        2138,
+        2139,
+        2140,
+        2141,
+        2142,
+        2143,
+        2144,
+        2145,
+        2146,
+        2147,
+        2148,
+        2149,
+        2150,
+        2151,
+        2152,
+        2153,
+        2154,
+        2155,
+        2156,
+        2157,
+        2158,
+        2159,
+        2160,
+        2161,
+        2162,
+        2163,
+        2164,
+        2165,
+        2166,
+        2167,
+        2168,
+        2169,
+        2170,
+        2171,
+        2172,
+        2173,
+        2174,
+        2175,
+        2176,
+        2177,
+        2178,
+        2179,
+        2180,
+        2181,
+        2182,
+        2183,
+        2184,
+        2185,
+        2186,
+        2187,
+        2188,
+        2189
+      ]
+    },
+    "eICU-CRD": {
+      "spearman_rho": 0.9999999999999999,
+      "p": NaN,
+      "years": [
+        2014,
+        2015
+      ]
+    }
+  },
+  "hierarchical_icc": {
+    "MIMIC care unit": {
+      "n": 3786,
+      "groups": 12,
+      "between_variance": 0.011880167461327284,
+      "within_variance": 0.07707418458071366,
+      "icc": 0.1335535270462379
+    },
+    "eICU hospital": {
+      "n": 410,
+      "groups": 15,
+      "between_variance": 0.007584814638769469,
+      "within_variance": 0.04405942678436448,
+      "icc": 0.14686660951460628
+    }
+  },
+  "regression_calibration": {
+    "MIMIC-IV": {
+      "n": 3702,
+      "calibration_slope_lambda": 0.9723893866851003,
+      "nominal_or_per_0.1": 1.0086355321369722,
+      "nominal_ci_low": 0.974571610965466,
+      "nominal_ci_high": 1.047715011085417,
+      "corrected_or_per_0.1": 0.9942571813465263,
+      "corrected_ci_low": 0.9581261556839145,
+      "corrected_ci_high": 1.031652373346517,
+      "regression_calibrated_or_per_0.1": 1.0088907439387942,
+      "regression_calibrated_ci_low": 0.9736927696558303,
+      "regression_calibrated_ci_high": 1.0492252728650746,
+      "bootstrap_n": 500
+    },
+    "eICU-CRD": {
+      "n": 414,
+      "calibration_slope_lambda": 1.0128867383621312,
+      "nominal_or_per_0.1": 0.9510305922102199,
+      "nominal_ci_low": 0.8622254024463132,
+      "nominal_ci_high": 1.0602483462447576,
+      "corrected_or_per_0.1": 0.9450643586950203,
+      "corrected_ci_low": 0.8602741745949951,
+      "corrected_ci_high": 1.0512363461842318,
+      "regression_calibrated_or_per_0.1": 0.9516370783394018,
+      "regression_calibrated_ci_low": 0.8647708719681766,
+      "regression_calibrated_ci_high": 1.0600574112898304,
+      "bootstrap_n": 486
+    }
+  }
+}

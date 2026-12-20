@@ -1,0 +1,30 @@
+{
+  "MIMIC-IV": {
+    "n": 3702,
+    "calibration_slope_lambda": 0.9723893866851003,
+    "nominal_or_per_0.1": 1.0086355321369722,
+    "nominal_ci_low": 0.974571610965466,
+    "nominal_ci_high": 1.047715011085417,
+    "corrected_or_per_0.1": 0.9942571813465263,
+    "corrected_ci_low": 0.9581261556839145,
+    "corrected_ci_high": 1.031652373346517,
+    "regression_calibrated_or_per_0.1": 1.0088907439387942,
+    "regression_calibrated_ci_low": 0.9736927696558303,
+    "regression_calibrated_ci_high": 1.0492252728650746,
+    "bootstrap_n": 500
+  },
+  "eICU-CRD": {
+    "n": 414,
+    "calibration_slope_lambda": 1.0128867383621312,
+    "nominal_or_per_0.1": 0.9510305922102199,
+    "nominal_ci_low": 0.8622254024463132,
+    "nominal_ci_high": 1.0602483462447576,
+    "corrected_or_per_0.1": 0.9450643586950203,
+    "corrected_ci_low": 0.8602741745949951,
+    "corrected_ci_high": 1.0512363461842318,
+    "regression_calibrated_or_per_0.1": 0.9516370783394018,
+    "regression_calibrated_ci_low": 0.8647708719681766,
+    "regression_calibrated_ci_high": 1.0600574112898304,
+    "bootstrap_n": 486
+  }
+}
